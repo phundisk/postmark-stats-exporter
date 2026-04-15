@@ -1,0 +1,14 @@
+services:
+  postmark-stats-exporter:
+    build: .
+    image: postmark-stats-exporter:local
+    ports:
+      - "8080:8080"
+    environment:
+      # Compose loads `.env` from this directory for variable substitution.
+      POSTMARK_ACCOUNT_TOKEN: ${POSTMARK_ACCOUNT_TOKEN}
+      # Optional:
+      # SCRAPE_INTERVAL: "600"
+      # INCLUDE_SERVERS: ""
+      # EXCLUDE_SERVERS: ""
+      # LOG_LEVEL: info
