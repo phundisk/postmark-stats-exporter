@@ -1,0 +1,4 @@
+/postmark-stats-exporter
+*.exe
+.DS_Store
+.env

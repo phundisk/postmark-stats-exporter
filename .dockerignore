@@ -1,0 +1,6 @@
+.git
+.github
+*.md
+!README.md
+postmark-stats-exporter
+.DS_Store
